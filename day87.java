@@ -1,0 +1,14 @@
+import java.util.Scanner;
+public class day87 {
+    public static void main(String[] args) {
+       Scanner input = new Scanner(System.in);
+int[] a = new int[3];
+for (int i = 0; i < 3; i++) {
+        a[i] = input.nextInt();  
+    }
+    a[1] = 20;
+    for (int i = 0; i < 3; i++) {  
+        System.out.println(a[i]);  
+    }  
+}
+}
